@@ -1,0 +1,18 @@
+telegram:
+    bot_token: ""
+    chat_id: ""
+destination:
+    name: Colombo
+    latitude: 6.9271
+    longitude: 79.8612
+    arrival_radius_km: 20
+alert_thresholds:
+    - 25
+    - 50
+    - 75
+    - 98
+vessels:
+    - name: Ever Ethic
+      mt_ship_id: "202836"
+    - name: Ever Muse
+      mt_ship_id: "9303772"
